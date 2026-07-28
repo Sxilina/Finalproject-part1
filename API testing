@@ -1,0 +1,8 @@
+curl -X POST http://localhost:5001/api/courses \
+  -H "Content-Type: application/json" \
+  -d '{
+    "name": "Python Basics",
+    "description": "Learn Python fundamentals",
+    "target_date": "2025-12-31",
+    "status": "Not Started"
+}'
